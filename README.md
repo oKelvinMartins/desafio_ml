@@ -33,7 +33,7 @@ O desenvolvimento da solução seguiu os seguintes passos:
 2. **Análise de Valores Em Falta (NaN)**: Verificação da integridade da base de dados (não houve presença de valores nulos).
 3. **Pré-Processamento**: Conversão das variáveis categóricas de texto (`sex`, `smoker`, `region`) em variáveis numéricas usando `LabelEncoder` do Scikit-Learn.
 4. **Análise Exploratória de Dados (EDA)**: Geração de gráficos (como *Boxplots*) para entender a distribuição dos dados, formulação de hipóteses (ex: fumadores e pessoas com idade avançada geram custos maiores) e análise de *outliers*.
-5. **Modelagem**: Aplicação do algoritmo de **Regressão Linear** para prever o custo (`charges`).
+5. **Modelagem**: Aplicação do algoritmo de **XGBOOST** ,**Random Forest** e **CATBOOST**  para prever o custo (`charges`).
 6. **Avaliação do Modelo**: Avaliação da performance através de métricas de erro como **MAE** (Erro Médio Absoluto), **MSE** (Erro Quadrático Médio) e **RMSE** (Raiz do Erro Quadrático Médio).
 
 ---
