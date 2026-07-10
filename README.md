@@ -43,7 +43,7 @@ O desenvolvimento da solução seguiu os seguintes passos:
 * **Bibliotecas**: 
   * `pandas`: Manipulação e análise de dados.
   * `seaborn` / `matplotlib`: Visualização de dados.
-  * `scikit-learn`: Pré-processamento (LabelEncoder), construção do modelo (Linear Regression) e métricas de avaliação.
+  * `scikit-learn`: Pré-processamento (LabelEncoder), construção do modelo de regressão e métricas de avaliação.
 
 ---
 
